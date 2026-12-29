@@ -145,6 +145,7 @@
 | [0189-rotate-array](https://github.com/Kavita-2027/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Kavita-2027/leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Kavita-2027/leetcode/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/Kavita-2027/leetcode/tree/master/0507-perfect-number) |
 | [1017-convert-to-base-2](https://github.com/Kavita-2027/leetcode/tree/master/1017-convert-to-base-2) |
 ## Linked List
 |  |
